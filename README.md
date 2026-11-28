@@ -146,3 +146,7 @@ requirements.txt  LICENSE  README.md
 ## 📄 License
 [MIT](LICENSE) © 2026 Rishabh Aryan. The dataset belongs to its Kaggle author (MIT); YOLO11 is by Ultralytics (AGPL-3.0);
 ONNX Runtime Web is by Microsoft (MIT).
+
+---
+
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
